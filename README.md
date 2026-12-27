@@ -1,6 +1,7 @@
 # Code and derived data for: Does MAUDE know which spine implants fail?
 
-Code and class-level tables for an issue of Spine Signal by David B. Kurland. The analysis fits a gamma-Poisson
+Code and class-level tables for an [issue of Spine Signal](https://davidkurlandmd.com/signal/does-maude-know/) by
+[David B. Kurland, MD, PhD](https://davidkurlandmd.com). The analysis fits a gamma-Poisson
 shrinker (DuMouchel 1999) to every MAUDE adverse-event report filed under the 22 FDA product codes for spinal implants,
 by device type. Source: openFDA device adverse-event endpoint, queried September 24, 2026. The code was written with
 AI assistance.
