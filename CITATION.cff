@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: dataset
+title: "Code and derived data for: Does MAUDE know which spine implants fail?"
+version: 1.0.0
+date-released: 2026-12-27
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Kurland
+    given-names: David B.
+keywords:
+  - MAUDE
+  - spinal implants
+  - adverse event reporting
+  - disproportionality analysis
+  - gamma-Poisson shrinker
+  - empirical Bayes

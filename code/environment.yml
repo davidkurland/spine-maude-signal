@@ -1,0 +1,9 @@
+name: spine-maude-signal
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.14
+  - numpy=2.5.3
+  - scipy=1.18.1
+  - pandas=3.0.6
+  - requests=2.34.2

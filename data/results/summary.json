@@ -1,0 +1,319 @@
+{
+ "input": "maude_spine_20260924_1790293719.csv",
+ "rows_report_x_code": 85160,
+ "reports": 85116,
+ "years_received": [
+  1992,
+  2026
+ ],
+ "product_codes": 22,
+ "device_types_in_tables": 18,
+ "device_types_below_min": [
+  "OQB",
+  "PHM",
+  "PLR",
+  "PWG"
+ ],
+ "rows_by_code": {
+  "NKB": 24738,
+  "MNI": 3992,
+  "MNH": 4393,
+  "OSH": 106,
+  "MCV": 1178,
+  "KWP": 14609,
+  "NQP": 848,
+  "JDN": 910,
+  "NQW": 202,
+  "MRW": 105,
+  "KWQ": 10584,
+  "MAX": 9238,
+  "ODP": 1116,
+  "PHM": 23,
+  "OVD": 1270,
+  "OVE": 2391,
+  "OQB": 29,
+  "MQP": 2934,
+  "PLR": 13,
+  "MJO": 6183,
+  "QHP": 296,
+  "PWG": 2
+ },
+ "reports_listing_two_in_scope_codes": 42,
+ "rows_with_more_than_one_in_scope_code": 86,
+ "manufacturer_report_rows": 82324,
+ "manufacturer_reports": 82323,
+ "pedicle_screw_rows": 34407,
+ "device_problem_terms": 367,
+ "patient_problem_terms": 513,
+ "device_problem_mentions_Break": 19170,
+ "rows_no_informative_device_problem": 22781,
+ "rows_no_informative_patient_problem": 60481,
+ "death_rows": 288,
+ "death_reports": 287,
+ "summary_report_rows": 24,
+ "fda_requested_rows": 10572,
+ "fda_requested_rows_2011_2016": 9926,
+ "rows_by_year": {
+  "1992": 4,
+  "1993": 10,
+  "1994": 333,
+  "1995": 368,
+  "1996": 101,
+  "1997": 279,
+  "1998": 273,
+  "1999": 287,
+  "2000": 409,
+  "2001": 182,
+  "2002": 223,
+  "2003": 337,
+  "2004": 360,
+  "2005": 830,
+  "2006": 636,
+  "2007": 1176,
+  "2008": 1566,
+  "2009": 2093,
+  "2010": 2506,
+  "2011": 2800,
+  "2012": 4881,
+  "2013": 6699,
+  "2014": 5063,
+  "2015": 5621,
+  "2016": 5073,
+  "2017": 4715,
+  "2018": 4489,
+  "2019": 5040,
+  "2020": 5487,
+  "2021": 5496,
+  "2022": 3975,
+  "2023": 3079,
+  "2024": 4405,
+  "2025": 3697,
+  "2026": 2667
+ },
+ "cells": {
+  "A": {
+   "total": 162,
+   "eb05_ge_2": 2
+  },
+  "B": {
+   "total": 234,
+   "eb05_ge_2": 10
+  },
+  "A_without_FDA_requested": {
+   "total": 162,
+   "eb05_ge_2": 2
+  },
+  "A_2019_onward": {
+   "total": 117,
+   "eb05_ge_2": 1
+  }
+ },
+ "signal_cells_with_ic025_above_0": "12 of 12",
+ "priors": {
+  "A": {
+   "alpha1": 5.016266103289662,
+   "beta1": 4.734295219462725,
+   "alpha2": 526.9574770161662,
+   "beta2": 2322.4433320920866,
+   "P": 0.8829124965543507,
+   "nll": 856.6069847632641,
+   "cells": 162.0
+  },
+  "B": {
+   "alpha1": 0.6525162751765567,
+   "beta1": 0.5516275553305772,
+   "alpha2": 6.762954592499333,
+   "beta2": 6.95407125952205,
+   "P": 0.4202032962919873,
+   "nll": 1004.7832776512668,
+   "cells": 234.0
+  },
+  "A_without_FDA_requested": {
+   "alpha1": 4700.855716871268,
+   "beta1": 22026.465794806718,
+   "alpha2": 4.654820148440769,
+   "beta2": 4.391937061904531,
+   "P": 0.10497942584297386,
+   "nll": 839.5595729367839,
+   "cells": 162.0
+  },
+  "A_2019_onward": {
+   "alpha1": 5.511753135475599,
+   "beta1": 16.670116375579816,
+   "alpha2": 7.658538462089337,
+   "beta2": 6.498215723992989,
+   "P": 0.22206492427161748,
+   "nll": 565.9970027449268,
+   "cells": 117.0
+  }
+ },
+ "category_map": {
+  "device": {
+   "Fracture / breakage": [
+    "Break",
+    "Fracture",
+    "Crack",
+    "Implant breakage or physical damage",
+    "Component(s), broken",
+    "Material Fragmentation"
+   ],
+   "Migration / dislodgement": [
+    "Migration or Expulsion of Device",
+    "Migration",
+    "Device Slipped",
+    "Device Dislodged or Dislocated",
+    "Unintended Movement",
+    "Dislodged",
+    "Displacement",
+    "Expulsion",
+    "Component Falling"
+   ],
+   "Loosening / failure to integrate": [
+    "Loosening of Implant Not Related to Bone-Ingrowth",
+    "Loose",
+    "Loose or Intermittent Connection",
+    "Failure to Osseointegrate",
+    "Osseointegration Problem",
+    "Unstable",
+    "Failure To Adhere Or Bond"
+   ],
+   "Disassembly / detachment": [
+    "Detachment Of Device Component",
+    "Detachment of Device or Device Component",
+    "Disassembly",
+    "Disconnection",
+    "Disengaged",
+    "Material Separation",
+    "Connection Problem",
+    "Component Missing"
+   ],
+   "Deformation / collapse": [
+    "Material Deformation",
+    "Material Twisted/Bent",
+    "Bent",
+    "Collapse",
+    "Mechanics Altered",
+    "Material Protrusion/Extrusion",
+    "Material Integrity Problem"
+   ],
+   "Wear / corrosion / debris": [
+    "Metal Shedding Debris",
+    "Corroded",
+    "Naturally Worn",
+    "Biocompatibility",
+    "Device Appears to Trigger Rejection",
+    "Torn Material",
+    "Material Split, Cut or Torn"
+   ],
+   "Malposition / insertion difficulty": [
+    "Malposition of Device",
+    "Failure to Align",
+    "Difficult to Insert",
+    "Positioning Problem",
+    "Difficult To Position",
+    "Failure to Advance",
+    "Difficult to Advance",
+    "Mechanical Jam",
+    "Sticking",
+    "Physical Resistance/Sticking",
+    "Entrapment of Device",
+    "Improper or Incorrect Procedure or Method",
+    "Use of Device Problem",
+    "Fitting Problem",
+    "Inadequacy of Device Shape and/or Size",
+    "Device Damaged by Another Device",
+    "Human-Device Interface Problem",
+    "Device Handling Problem"
+   ],
+   "Difficult to remove / retained fragment": [
+    "Difficult to Remove",
+    "Device, or device fragments remain in patient"
+   ],
+   "Incompatibility / wrong component": [
+    "Device-Device Incompatibility",
+    "Patient-Device Incompatibility",
+    "Compatibility Problem",
+    "Patient Device Interaction Problem",
+    "Nonstandard Device"
+   ]
+  },
+  "patient": {
+   "Pain": [
+    "Pain",
+    "Neck Pain",
+    "Implant Pain",
+    "Discomfort",
+    "Inadequate Pain Relief"
+   ],
+   "Infection": [
+    "Unspecified Infection",
+    "Post Operative Wound Infection"
+   ],
+   "Nonunion / impaired healing": [
+    "Nonunion/Delayed-union Bone Fracture",
+    "Impaired Healing",
+    "Inadequate Osseointegration"
+   ],
+   "Bone fracture / vertebral injury": [
+    "Bone Fracture(s)",
+    "Spinal Column Injury"
+   ],
+   "Neurological deficit": [
+    "Numbness",
+    "Nerve Damage",
+    "Neurological Deficit/Dysfunction",
+    "Spinal Cord Injury",
+    "Paralysis",
+    "Weakness",
+    "Neuropathy",
+    "Muscle Weakness/Atrophy",
+    "Unspecified Nervous System Problem"
+   ],
+   "Dysphagia": [
+    "Dysphagia/ Odynophagia"
+   ],
+   "CSF leak": [
+    "Cerebrospinal Fluid Leakage"
+   ],
+   "Osteolysis": [
+    "Osteolysis"
+   ],
+   "Heterotopic ossification": [
+    "Extraskeletal ossification"
+   ],
+   "Hypersensitivity / inflammation": [
+    "Hypersensitivity/Allergic reaction",
+    "Reaction",
+    "Inflammation"
+   ],
+   "Bleeding / hematoma": [
+    "Hematoma",
+    "Hemorrhage/Blood Loss/Bleeding"
+   ],
+   "Stenosis / loss of motion": [
+    "Stenosis",
+    "Loss of Range of Motion"
+   ],
+   "Death": [
+    "Death"
+   ]
+  },
+  "device_terms_left_out": [
+   "Adverse Event Without Identified Device or Use Problem",
+   "Appropriate Device Problem Term/Code Not Available",
+   "Device Issue",
+   "Device Operates Differently Than Expected",
+   "Device remains implanted",
+   "Device, removal of (non-implant)",
+   "Explanted",
+   "Implant, removal of",
+   "Implant, repositioning of",
+   "Insufficient Device Problem Information",
+   "Mechanical Problem",
+   "No Apparent Adverse Event",
+   "Other (for use when an appropriate device code cannot be identified)",
+   "Replace",
+   "Unknown (for use when the device problem is not known)"
+  ]
+ }
+}

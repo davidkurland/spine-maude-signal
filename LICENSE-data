@@ -1,0 +1,6 @@
+The derived data in data/ are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0), copyright (c) 2026 David B. Kurland. Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party data: the source records are US Food and Drug Administration MAUDE reports obtained through openFDA,
+which are US government works in the public domain. Raw pulls are not redistributed here; code/pull_maude.py
+recreates them.

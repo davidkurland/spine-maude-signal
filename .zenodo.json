@@ -1,0 +1,10 @@
+{
+  "title": "Code and derived data for: Does MAUDE know which spine implants fail?",
+  "description": "<p>Code and class-level derived tables for a gamma-Poisson shrinker (DuMouchel 1999) applied to every FDA MAUDE adverse-event report for the 22 FDA product codes that cover spinal implants, by device type (openFDA, queried September 24, 2026). Disproportionality generates hypotheses; MAUDE data cannot establish event rates or compare devices. Code: MIT license; data: CC BY 4.0.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "creators": [{"name": "Kurland, David B."}],
+  "keywords": ["MAUDE", "spinal implants", "adverse event reporting", "disproportionality analysis", "gamma-Poisson shrinker", "empirical Bayes"]
+}
